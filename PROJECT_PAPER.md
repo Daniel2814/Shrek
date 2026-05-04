@@ -279,7 +279,7 @@ The Shrekification model performed style transfer on input images into Shrek-aes
 
 ![Original portrait](assets/Fred_Durst.png) *Figure 3: Second test case - original portrait input*
 
-![Shrekified portrait](assets/Shrekified_durst.png) *Figure 4: Shrekified transformation of portrait - Demonstration of issues with retraining. This image was not as successful* ("Prompt: Make this image like Shrek")
+![Shrekified portrait](assets/Shrekified_durst.png) *Figure 4: Shrekified transformation of portrait - Demonstration of issues with retraining. This image was not as successful* (Prompt: "Make this image like Shrek")
 
 ## 8. Conclusion
 
