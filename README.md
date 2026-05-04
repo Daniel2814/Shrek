@@ -44,6 +44,57 @@ cd /Users/danielnickas/Downloads/Shrek
 pip install -r requirements.txt
 ```
 
+## Using in Google Colab
+
+For a quick start without local setup, use this Google Colab workflow:
+
+### 1. Clone the Repository
+```python
+!git clone https://github.com/Daniel2814/Shrek.git
+%cd Shrek
+```
+
+### 2. Install Dependencies
+```python
+!pip install -r requirements.txt
+```
+
+### 3. Mount Google Drive (Optional - for persistent storage)
+```python
+from google.colab import drive
+drive.mount('/content/drive')
+```
+
+### 4. Download Pre-trained Weights
+```python
+# Download LoRA weights and IP-Adapter
+!wget -P ./models/ https://your-model-url/shrek_lora.safetensors
+!wget -P ./models/ https://your-model-url/ip_adapter_weights.bin
+```
+
+### 5. Run Inference
+```python
+import torch
+from PIL import Image
+from diffusers import StableDiffusionXLPipeline
+# Load your models and generate shrekified images
+# See notebooks/Shrekification.ipynb for full example
+```
+
+### 6. Upload & Download Results
+```python
+# Download generated images
+from google.colab import files
+files.download('shrekified.png')
+```
+
+**Note**: Google Colab provides free GPU access (T4) which is sufficient for inference. For training, consider using a Colab Pro account or local machine for better performance.
+
+### Example Colab Notebook
+Open the [Shrekification.ipynb](notebooks/Shrekification.ipynb) notebook - it's pre-configured for Colab execution with all necessary cells for environment setup and inference.
+
+## Getting Started (Local)
+
 ### 2. Prepare Dataset
 ```bash
 # Option A: Use existing dataset
